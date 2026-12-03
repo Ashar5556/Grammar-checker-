@@ -25,9 +25,9 @@ export default async function handler(req, res) {
         "Authorization": `Bearer ${process.env.api}`
       },
       body: JSON.stringify({
-        model: "llama-3.3-70b-versatile", // stable model
+        model: "openai/gpt-oss-120b", // stable model
         temperature: 0.2,
-        max_tokens: 500,
+        max_tokens: 1500,
         messages: [
           {
             role: "system",
